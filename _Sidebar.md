@@ -1,1 +1,1 @@
-Hello?(https://github.com/Remorc/website/wiki)
+[Hello?](https://github.com/Remorc/website/wiki)
